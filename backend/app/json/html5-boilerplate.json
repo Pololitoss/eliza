@@ -1,0 +1,257 @@
+{
+    "repository_url": "https://github.com/h5bp/html5-boilerplate",
+    "arborescence": {
+        "html5-boilerplate-main": {
+            ".gitattributes": {
+                "analyse": "Aperçu : # Automatically normalize line endings for all text-based files | # https://git-scm.com/docs/gitattributes#_end_of_line_conversion",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.gitattributes"
+            },
+            ".gitignore": {
+                "analyse": "Aperçu : **/.DS_Store | archive",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.gitignore"
+            },
+            "docs": {
+                "about-this-repo.md": {
+                    "analyse": "Aperçu : # About This Repo | This document outlines the configuration of this repo as well as the basic",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/about-this-repo.md"
+                },
+                "css.md": {
+                    "analyse": "Aperçu : [HTML5 Boilerplate homepage](https://html5boilerplate.com/) | [Documentation | table of contents](TOC.md)",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/css.md"
+                },
+                "TOC.md": {
+                    "analyse": "Aperçu : [HTML5 Boilerplate homepage](https://html5boilerplate.com/) | ## Getting started",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/TOC.md"
+                },
+                "faq.md": {
+                    "analyse": "Aperçu : [HTML5 Boilerplate homepage](https://html5boilerplate.com/) | [Documentation | table of contents](TOC.md)",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/faq.md"
+                },
+                "misc.md": {
+                    "analyse": "Aperçu : [HTML5 Boilerplate homepage](https://html5boilerplate.com/) | [Documentation | table of contents](TOC.md)",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/misc.md"
+                },
+                "js.md": {
+                    "analyse": "Aperçu : [HTML5 Boilerplate homepage](https://html5boilerplate.com/) | [Documentation | table of contents](TOC.md)",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/js.md"
+                },
+                "html.md": {
+                    "analyse": "Aperçu : [HTML5 Boilerplate homepage](https://html5boilerplate.com/) | [Documentation | table of contents](TOC.md)",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/html.md"
+                },
+                "usage.md": {
+                    "analyse": "Aperçu : [HTML5 Boilerplate homepage](https://html5boilerplate.com/) | [Documentation | table of contents](TOC.md)",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/usage.md"
+                },
+                "extend.md": {
+                    "analyse": "Aperçu : [HTML5 Boilerplate homepage](https://html5boilerplate.com) | [Documentation | table of contents](TOC.md)",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/docs/extend.md"
+                }
+            },
+            ".prettierignore": {
+                "analyse": "Aperçu : dist/",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.prettierignore"
+            },
+            "README.md": {
+                "analyse": "Aperçu : # [HTML5 Boilerplate](https://html5boilerplate.com/) | [![Build status](https://github.com/h5bp/html5-boilerplate/workflows/Build%20status/badge.svg)](https://github.com/h5bp/html5-boilerplate/actions?query=workflow%3A%22Build+status%22+branch%3Amain)",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/README.md"
+            },
+            ".npmrc": {
+                "analyse": "Aperçu : lockfile-version = 3 | registry = \"https://registry.npmjs.org/\"",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.npmrc"
+            },
+            "LICENSE.txt": {
+                "analyse": "Aperçu : Copyright (c) HTML5 Boilerplate | Permission is hereby granted, free of charge, to any person obtaining a copy of",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/LICENSE.txt"
+            },
+            "gulpfile.mjs": {
+                "analyse": "Aperçu : import fs from 'fs'; | import path from 'path';",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/gulpfile.mjs"
+            },
+            ".cspell.json": {
+                "analyse": "Clés principales : version, words, language, allowCompoundWords, files, ignoreRegExpList, ignorePaths, useGitignore",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.cspell.json"
+            },
+            "test": {
+                "file_existence.mjs": {
+                    "analyse": "Éléments clés : checkFiles, runTests",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/test/file_existence.mjs"
+                },
+                "file_content.mjs": {
+                    "analyse": "Éléments clés : checkString, runTests",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/test/file_content.mjs"
+                }
+            },
+            "src": {
+                ".gitattributes": {
+                    "analyse": "Aperçu : ## GITATTRIBUTES FOR WEB PROJECTS | #",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/.gitattributes"
+                },
+                "404.html": {
+                    "analyse": "Titre: Page Not Found | H1: Page Not Found",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/404.html"
+                },
+                ".gitignore": {
+                    "analyse": "Aperçu : # Include your project-specific ignores in this file | # Read about how to use .gitignore: https://help.github.com/articles/ignoring-files",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/.gitignore"
+                },
+                "webpack.common.js": {
+                    "analyse": "Aperçu : const path = require('path'); | module.exports = {",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/webpack.common.js"
+                },
+                "site.webmanifest": {
+                    "analyse": "Aperçu : { | \"short_name\": \"\",",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/site.webmanifest"
+                },
+                "index.html": {
+                    "analyse": "Titre: ",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/index.html"
+                },
+                "icon.png": {
+                    "analyse": "<Fichier ignoré : binaire ou extension non pertinente>",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/icon.png"
+                },
+                "icon.svg": {
+                    "analyse": "Aperçu : <svg xmlns=\"http://www.w3.org/2000/svg\" xml:space=\"preserve\" viewBox=\"0 0 192 192\"><path fill=\"#e08524\" d=\"M75.3 73.4H18.4l45.3 34.3L48.3 163l46.1-32.3 48.2 34.6-16.9-58.3 44.9-33.6H115l-20.5-55-19.2 55z\"/><path d=\"m96.7 18.8 18.2 8.2 16.5 44.3h-15.1L96.7 18.8zm-47 146 18.7 9.9 42.6-29.9-16.5-11.4-44.8 31.4zm79.1-56.8 17.4 9.4 18.6 60.1-19.7-11.3-16.3-58.2z\"/><path d=\"m173.1 74.3 17.8 9.2-44.7 34-17.4-9.4 44.3-33.8z\"/></svg>",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/icon.svg"
+                },
+                "webpack.config.prod.js": {
+                    "analyse": "Aperçu : const { merge } = require('webpack-merge'); | const common = require('./webpack.common.js');",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/webpack.config.prod.js"
+                },
+                "img": {
+                    ".gitkeep": {
+                        "analyse": "<Fichier vide ou illisible>",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/img/.gitkeep"
+                    }
+                },
+                "webpack.config.dev.js": {
+                    "analyse": "Aperçu : const { merge } = require('webpack-merge'); | const common = require('./webpack.common.js');",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/webpack.config.dev.js"
+                },
+                "robots.txt": {
+                    "analyse": "Aperçu : # https://www.robotstxt.org/ | # Allow crawling of all content",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/robots.txt"
+                },
+                "favicon.ico": {
+                    "analyse": "<Erreur de lecture : encodage non supporté ou fichier binaire>",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/favicon.ico"
+                },
+                "js": {
+                    "app.js": {
+                        "analyse": "<Fichier vide ou illisible>",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/js/app.js"
+                    },
+                    "vendor": {
+                        ".gitkeep": {
+                            "analyse": "<Fichier vide ou illisible>",
+                            "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/js/vendor/.gitkeep"
+                        }
+                    }
+                },
+                "package.json": {
+                    "analyse": "Clés principales : name, version, description, private, keywords, license, author, scripts, devDependencies",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/package.json"
+                },
+                ".editorconfig": {
+                    "analyse": "Aperçu : # editorconfig.org | root = true",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/src/.editorconfig"
+                }
+            },
+            "package-lock.json": {
+                "analyse": "Clés principales : name, version, lockfileVersion, requires, packages",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/package-lock.json"
+            },
+            ".prettierrc.json": {
+                "analyse": "Clés principales : bracketSameLine, embeddedLanguageFormatting, singleQuote, overrides",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.prettierrc.json"
+            },
+            "CHANGELOG.md": {
+                "analyse": "Aperçu : # Changelog | ## 9.0.1 (April 11, 2024)",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/CHANGELOG.md"
+            },
+            "eslint.config.mjs": {
+                "analyse": "Aperçu : import globals from 'globals'; | import js from '@eslint/js';",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/eslint.config.mjs"
+            },
+            ".github": {
+                "CONTRIBUTING.md": {
+                    "analyse": "Aperçu : # Contributing to HTML5 Boilerplate | ♥ [HTML5 Boilerplate](https://html5boilerplate.com/) and want to get involved?",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/CONTRIBUTING.md"
+                },
+                "CODE_OF_CONDUCT.md": {
+                    "analyse": "Aperçu : # Contributor Covenant Code of Conduct | ## Our Pledge",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/CODE_OF_CONDUCT.md"
+                },
+                "workflows": {
+                    "spellcheck.yml": {
+                        "analyse": "Aperçu : name: \"Check spelling\" | on: # rebuild any PRs and main branch changes",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/workflows/spellcheck.yml"
+                    },
+                    "codeql-analysis.yml": {
+                        "analyse": "Aperçu : name: \"CodeQL\" | on:",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/workflows/codeql-analysis.yml"
+                    },
+                    "build-dist.yml": {
+                        "analyse": "Aperçu : name: Build and PR dist changes | on:",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/workflows/build-dist.yml"
+                    },
+                    "push-to-template.yml": {
+                        "analyse": "Aperçu : name: Push to template repository | on:",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/workflows/push-to-template.yml"
+                    },
+                    "dependency-review.yml": {
+                        "analyse": "Aperçu : name: \"Dependency Review\" | on: [pull_request]",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/workflows/dependency-review.yml"
+                    },
+                    "test.yml": {
+                        "analyse": "Aperçu : name: Build status | on:",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/workflows/test.yml"
+                    },
+                    "publish.yml": {
+                        "analyse": "Aperçu : name: Publish | on:",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/workflows/publish.yml"
+                    },
+                    "ossf-scorecard.yml": {
+                        "analyse": "Aperçu : name: Scorecard supply-chain security | on:",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/workflows/ossf-scorecard.yml"
+                    }
+                },
+                "SUPPORT.md": {
+                    "analyse": "Aperçu : # Support | For personal support requests with HTML5 Boilerplate please use Stack Overflow",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/SUPPORT.md"
+                },
+                "PULL_REQUEST_TEMPLATE.md": {
+                    "analyse": "Aperçu : ## Types of changes | <!--- What types of changes does your code introduce? Put an `x` in all the boxes that apply: -->",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/PULL_REQUEST_TEMPLATE.md"
+                },
+                "ISSUE_TEMPLATE": {
+                    "bug_report.yml": {
+                        "analyse": "Aperçu : name: Report a bug | description: Tell us about a bug or issue you may have identified in HTML5 Boilerplate.",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml"
+                    },
+                    "config.yml": {
+                        "analyse": "Aperçu : blank_issues_enabled: false | contact_links:",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/ISSUE_TEMPLATE/config.yml"
+                    },
+                    "feature_request.yml": {
+                        "analyse": "Aperçu : name: Feature request | description: Suggest new or updated features to include in HTML5 Boilerplate.",
+                        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/ISSUE_TEMPLATE/feature_request.yml"
+                    }
+                },
+                "dependabot.yml": {
+                    "analyse": "Aperçu : version: 2 | updates:",
+                    "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.github/dependabot.yml"
+                }
+            },
+            "package.json": {
+                "analyse": "Clés principales : name, version, description, keywords, homepage, bugs, repository, license, files, scripts",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/package.json"
+            },
+            ".editorconfig": {
+                "analyse": "Aperçu : # For more information about the properties used in | # this file, please see the EditorConfig documentation:",
+                "url": "https://github.com/h5bp/html5-boilerplate/blob/main/.editorconfig"
+            }
+        }
+    }
+}

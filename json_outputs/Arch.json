@@ -1,0 +1,247 @@
+{
+    "Arch-master": {
+        ".gitignore": "Aperçu : dist | /.idea/",
+        "docs": {
+            "arch-banner.png": "<Fichier ignoré : binaire ou extension non pertinente>",
+            "DOCS.MD": "<Fichier vide ou illisible>"
+        },
+        "scripts": {
+            "UnityPublish.sh": "Aperçu : #!/bin/bash | # Publishes Unity release to dist/Assemblies using only netstandard2.0 and netstandard2.1",
+            "Test.sh": "Aperçu : #!/bin/bash | STATUS=0",
+            "Build.sh": "Aperçu : #!/bin/bash | #"
+        },
+        "CODE_OF_CONDUCT.md": "Aperçu : # Contributor Covenant Code of Conduct | ## Our Pledge",
+        "CONTRIBUTING.MD": "Aperçu : We welcome any bug fixes or performance improvements. | If a pull request contains a new feature, it should be wrapped in preprocessor variables as an optional feature if it affects Archs performance.",
+        "README.md": "Aperçu : ![Arch](docs/arch-banner.png) | [![Discord](https://img.shields.io/discord/1099813114876284928?style=for-the-badge&logo=discord&label=Arch)](https://discord.gg/htc8tX3NxZ)",
+        "src": {
+            "Arch.Benchmarks": {
+                "EntityInfoStorageBenchmark.cs": "Éléments clés : Arch, EntityInfoStorageBenchmark",
+                "QueryBenchmark.cs": "Éléments clés : Arch, QueryBenchmark, VelocityUpdate, VelocityEntityUpdate",
+                "TryGetBenchmark.cs": "Éléments clés : Arch, TryGetBenchmark",
+                "ArchetypeIterationBenchmark.cs": "Éléments clés : Arch, ArchetypeIterationBenchmark",
+                "ArchetypeIterationTechnqiquesBenchmark.cs": "Éléments clés : Arch, ArchetypeIterationTechniquesBenchmark",
+                "Benchmark.cs": "Éléments clés : Arch, Benchmark",
+                "AddRemoveBenchmark.cs": "Éléments clés : Arch, AddRemoveBenchmark",
+                "Arch.Benchmarks.csproj": "Aperçu : ﻿<Project Sdk=\"Microsoft.NET.Sdk\"> | <PropertyGroup>",
+                "Utils": {
+                    "Structs.cs": "Éléments clés : Arch, Transform, Velocity, Rotation, Position2D, Position3D, Health"
+                }
+            },
+            "Arch.Samples": {
+                "Extensions.cs": "Éléments clés : Arch, RandomExtensions",
+                "Systems.cs": "Éléments clés : Arch, Bounce",
+                "Arch.Samples.csproj": "Aperçu : ﻿<Project Sdk=\"Microsoft.NET.Sdk\"> | <PropertyGroup>",
+                "Game.cs": "Éléments clés : Arch",
+                "Components.cs": "Éléments clés : Arch, Position, Velocity, Sprite",
+                "Program.cs": "Aperçu : ﻿using Arch.Samples; | // Info:"
+            },
+            "Arch.Tests": {
+                "CommandBufferTest.cs": "Éléments clés : Arch",
+                "ChunkTest.cs": "Éléments clés : Arch",
+                "EntityTest.cs": "Éléments clés : Arch",
+                "EnumeratorTest.cs": "Éléments clés : Arch",
+                "ArchetypeTest.cs": "Éléments clés : Arch",
+                "WorldTest.cs": "Éléments clés : Arch",
+                "MultiThreadTest.cs": "Éléments clés : Arch, MultiThreadTest",
+                "StructuralSparseArrayTest.cs": "Éléments clés : Arch",
+                "Arch.Tests.csproj": "Aperçu : ﻿<Project Sdk=\"Microsoft.NET.Sdk\"> | <PropertyGroup>",
+                "Extensions": {
+                    "ArrayExtensionsTests.cs": "Éléments clés : Arch"
+                },
+                "QueryTest.cs": "Éléments clés : Arch, RotCounter, EntityCounter",
+                "BitSetTest.cs": "Éléments clés : Arch",
+                "EventTest.cs": "Éléments clés : Arch, EventAsserter, EventTestComponentOne, EventTestComponentTwo",
+                "Utils": {
+                    "Structs.cs": "Éléments clés : Arch, Transform, Rotation, Ai"
+                }
+            },
+            "Arch": {
+                "Core": {
+                    "Archetype.cs": "Éléments clés : Arch, Archetypes",
+                    "ComponentRegistry.cs": "Éléments clés : Arch, ComponentRegistry, ArrayRegistry, ArrayFactory, Component, JobMeta",
+                    "Edges": {
+                        "World.Edges.cs": "Éléments clés : Arch",
+                        "Archetype.Edges.cs": "Éléments clés : Arch"
+                    },
+                    "Jobs": {
+                        "Jobs.cs": "Éléments clés : Arch, JobMeta, IChunkJob, ForEachJob, IForEachJob",
+                        "World.Jobs.cs": "Éléments clés : Arch"
+                    },
+                    "Events": {
+                        "World.Events.cs": "Éléments clés : Arch",
+                        "Events.cs": "Aperçu : ﻿namespace Arch.Core.Events; | /// <summary>",
+                        "EventHandlers.cs": "Aperçu : ﻿namespace Arch.Core.Events; | /// <summary>",
+                        "EventTypeRegistry.cs": "Éléments clés : Arch"
+                    },
+                    "Enumerators.cs": "Éléments clés : Arch",
+                    "Query.cs": "Éléments clés : Arch, SignatureBuilder, Signature",
+                    "Settings.cs": "Éléments clés : Arch, ChunkLayoutMode, ChunkLayoutConfig",
+                    "Entity.cs": "Éléments clés : Arch",
+                    "Chunk.cs": "Éléments clés : Arch, Chunks",
+                    "Extensions": {
+                        "Dangerous": {
+                            "DangerousWorldExtensions.cs": "Éléments clés : Arch, DangerousWorldExtensions",
+                            "DangerousArchetypeExtensions.cs": "Éléments clés : Arch, DangerousArchetypeExtensions",
+                            "DangerousEntityExtensions.cs": "Éléments clés : Arch, DangerousEntityExtensions",
+                            "DangerousChunkExtensions.cs": "Éléments clés : Arch, DangerousChunkExtensions"
+                        },
+                        "EntityExtensions.cs": "Éléments clés : Arch",
+                        "Internal": {
+                            "ComponentTypeExtensions.cs": "Éléments clés : Arch",
+                            "MathExtensions.cs": "Aperçu : ﻿namespace Arch.Core.Extensions.Internal; | /// <summary>",
+                            "HashCodeExtensions.cs": "Aperçu : ﻿namespace Arch.Core.Extensions.Internal; | internal static class HashCodeExtensions",
+                            "ArrayExtensions.cs": "Éléments clés : Arch",
+                            "JobExtensions.cs": "Éléments clés : Arch",
+                            "BitSetExtensions.cs": "Éléments clés : Arch"
+                        }
+                    },
+                    "EntityInfo.cs": "Éléments clés : Arch, EntityData",
+                    "Utils": {
+                        "EntityDebugView.cs": "Éléments clés : Arch",
+                        "ReadOnlyRef.cs": "Éléments clés : Arch",
+                        "BitSet.cs": "Éléments clés : Arch",
+                        "StructuralChangeAttribute.cs": "Aperçu : ﻿namespace Arch.Core; | /// <summary>",
+                        "Ref.cs": "Éléments clés : Arch",
+                        "NetStandardList.cs": "Éléments clés : Arch, NetStandardList",
+                        "ArrayPool.cs": "Éléments clés : Arch"
+                    },
+                    "World.cs": "Éléments clés : Arch, IForEach"
+                },
+                "Buffer": {
+                    "StructuralSparseSet.cs": "Éléments clés : Arch",
+                    "CommandBuffer.cs": "Éléments clés : Arch",
+                    "SparseSet.cs": "Éléments clés : Arch"
+                },
+                "Templates": {
+                    "QueryDescription.WithAny.tt": "Éléments clés : Arch",
+                    "World.InlineParallelEntityQuery.cs": "Éléments clés : Arch",
+                    "QueryDescription.WithAll.tt": "Éléments clés : Arch",
+                    "World.InlineParallelQuery.cs": "Éléments clés : Arch",
+                    "World.EntityQuery.cs": "Éléments clés : Arch",
+                    "Chunk.GetFirst.tt": "Éléments clés : Arch",
+                    "Entity.Remove.tt": "Éléments clés : Arch",
+                    "QueryDescription.WithAny.cs": "Éléments clés : Arch",
+                    "Entity.Has.cs": "Éléments clés : Arch",
+                    "IForEachWithEntity.tt": "Éléments clés : Arch, IForEachWithEntity",
+                    "World.InlineParallelEntityQuery.tt": "Éléments clés : Arch",
+                    "ForEach.tt": "Éléments clés : Arch",
+                    "Archetype.Has.cs": "Éléments clés : Arch",
+                    "Chunk.GetComponentRow.cs": "Éléments clés : Arch",
+                    "QueryDescription.WithNone.cs": "Éléments clés : Arch",
+                    "Entity.Set.tt": "Éléments clés : Arch",
+                    "Chunk.GetFirst.cs": "Éléments clés : Arch",
+                    "World.InlineEntityQuery.tt": "Éléments clés : Arch",
+                    "World.ParallelQuery.cs": "Éléments clés : Arch",
+                    "IForEach.cs": "Éléments clés : Arch, IForEach",
+                    "World.Set.tt": "Éléments clés : Arch",
+                    "World.AddWithQueryDescription.tt": "Éléments clés : Arch",
+                    "Archetype.Has.tt": "Éléments clés : Arch",
+                    "World.Add.cs": "Éléments clés : Arch",
+                    "World.ParallelQueryWithEntity.cs": "Éléments clés : Arch",
+                    "Archetype.Set.tt": "Éléments clés : Arch",
+                    "IForEach.tt": "Éléments clés : Arch, IForEach",
+                    "World.Has.tt": "Éléments clés : Arch",
+                    "ForEachJob.tt": "Éléments clés : Arch, ForEachJob",
+                    "Entity.Set.cs": "Éléments clés : Arch",
+                    "World.RemoveWithQueryDescription.tt": "Éléments clés : Arch",
+                    "World.CreateBulk.tt": "Éléments clés : Arch",
+                    "World.Add.tt": "Éléments clés : Arch",
+                    "ForEach.cs": "Éléments clés : Arch",
+                    "Archetype.Get.cs": "Éléments clés : Arch",
+                    "Chunk.GetComponentRow.tt": "Éléments clés : Arch",
+                    "Chunk.GetSpan.tt": "Éléments clés : Arch",
+                    "QueryDescription.WithNone.tt": "Éléments clés : Arch",
+                    "World.Create.cs": "Éléments clés : Arch",
+                    "Components.tt": "Éléments clés : Arch",
+                    "Chunk.GetEntityComponentRow.cs": "Éléments clés : Arch",
+                    "World.InlineQuery.cs": "Éléments clés : Arch",
+                    "Chunk.GetEntityComponentRow.tt": "Éléments clés : Arch",
+                    "World.SetWithQueryDescription.cs": "Éléments clés : Arch",
+                    "Component.tt": "Éléments clés : Arch, Component",
+                    "Archetype.Add.tt": "Éléments clés : Arch",
+                    "Chunk.Index.cs": "Éléments clés : Arch",
+                    "Archetype.Add.cs": "Éléments clés : Arch",
+                    "EntityComponents.cs": "Éléments clés : Arch",
+                    "Chunk.GetSpan.cs": "Éléments clés : Arch",
+                    "Entity.Remove.cs": "Éléments clés : Arch",
+                    "World.EnsureCapacity.cs": "Éléments clés : Arch",
+                    "Chunk.GetArray.tt": "Éléments clés : Arch",
+                    "Component.cs": "Éléments clés : Arch, Component",
+                    "ForEachWithEntity.tt": "Éléments clés : Arch",
+                    "IForEachJob.tt": "Éléments clés : Arch, IForEachJob",
+                    "Chunk.Set.cs": "Éléments clés : Arch",
+                    "IForEachWithEntityJob.cs": "Éléments clés : Arch, IForEachWithEntityJob",
+                    "World.EntityQuery.tt": "Éléments clés : Arch",
+                    "World.Get.cs": "Éléments clés : Arch",
+                    "Helpers.ttinclude": "Aperçu : <#@ import namespace=\"System.Text\" #> | <#@ import namespace=\"System.Collections.Generic\" #>",
+                    "IForEachWithEntity.cs": "Éléments clés : Arch, IForEachWithEntity",
+                    "World.Remove.cs": "Éléments clés : Arch",
+                    "World.InlineParallelQuery.tt": "Éléments clés : Arch",
+                    "World.InlineEntityQueryWithRef.cs": "Éléments clés : Arch",
+                    "Chunk.Index.tt": "Éléments clés : Arch",
+                    "World.RemoveWithQueryDescription.cs": "Éléments clés : Arch",
+                    "World.InlineQuery.tt": "Éléments clés : Arch",
+                    "ForEachWithEntityJob.cs": "Éléments clés : Arch, ForEachWithEntityJob",
+                    "World.InlineQueryWithRef.cs": "Éléments clés : Arch",
+                    "Chunk.Has.tt": "Éléments clés : Arch",
+                    "QueryDescription.WithExclusive.tt": "Éléments clés : Arch",
+                    "World.InlineQueryWithRef.tt": "Éléments clés : Arch",
+                    "World.CreateBulk.cs": "Éléments clés : Arch",
+                    "IForEachWithEntityJob.tt": "Éléments clés : Arch, IForEachWithEntityJob",
+                    "World.InlineEntityQuery.cs": "Éléments clés : Arch",
+                    "World.Has.cs": "Éléments clés : Arch",
+                    "World.Create.tt": "Éléments clés : Arch",
+                    "World.Remove.tt": "Éléments clés : Arch",
+                    "Archetype.SetRange.tt": "Éléments clés : Arch",
+                    "World.SetWithQueryDescription.tt": "Éléments clés : Arch",
+                    "Archetype.SetRange.cs": "Éléments clés : Arch",
+                    "Entity.Add.cs": "Éléments clés : Arch",
+                    "EntityComponents.tt": "Éléments clés : Arch",
+                    "Chunk.GetArray.cs": "Éléments clés : Arch",
+                    "ForEachWithEntityJob.tt": "Éléments clés : Arch, ForEachWithEntityJob",
+                    "World.ParallelQueryWithEntity.tt": "Éléments clés : Arch",
+                    "Chunk.Has.cs": "Éléments clés : Arch",
+                    "World.InlineEntityQueryWithRef.tt": "Éléments clés : Arch",
+                    "World.Query.tt": "Éléments clés : Arch",
+                    "QueryDescription.WithAll.cs": "Éléments clés : Arch",
+                    "Archetype.Get.tt": "Éléments clés : Arch",
+                    "World.Query.cs": "Éléments clés : Arch",
+                    "IForEachJob.cs": "Éléments clés : Arch, IForEachJob",
+                    "World.EnsureCapacity.tt": "Éléments clés : Arch",
+                    "ForEachJob.cs": "Éléments clés : Arch, ForEachJob",
+                    "World.Get.tt": "Éléments clés : Arch",
+                    "World.ParallelQuery.tt": "Éléments clés : Arch",
+                    "World.Set.cs": "Éléments clés : Arch",
+                    "Entity.Has.tt": "Éléments clés : Arch",
+                    "ForEachWithEntity.cs": "Éléments clés : Arch",
+                    "World.AddWithQueryDescription.cs": "Éléments clés : Arch",
+                    "Chunk.Set.tt": "Éléments clés : Arch",
+                    "Entity.Get.tt": "Éléments clés : Arch",
+                    "QueryDescription.WithExclusive.cs": "Éléments clés : Arch",
+                    "Entity.Get.cs": "Éléments clés : Arch",
+                    "Entity.Add.tt": "Éléments clés : Arch",
+                    "Components.cs": "Éléments clés : Arch",
+                    "Archetype.Set.cs": "Éléments clés : Arch"
+                },
+                "Arch.csproj": "Aperçu : ﻿<Project Sdk=\"Microsoft.NET.Sdk\"> | <PropertyGroup>",
+                "Pollyfilling": {
+                    "UnscopedRef.cs": "Éléments clés : System",
+                    "SkipLocalsInit.cs": "Éléments clés : System",
+                    "CollectionBuilder.cs": "Éléments clés : System",
+                    "IsExternalInit.cs": "Éléments clés : System"
+                }
+            }
+        },
+        "LICENSE.MD": "Aperçu : Apache License | Version 2.0, January 2004",
+        ".github": {
+            "FUNDING.yml": "Aperçu : # These are supported funding model platforms | github: [genaray]",
+            "workflows": {
+                "workflows.yaml": "Aperçu : name: \"Continuous Integration\" | on:"
+            },
+            "release.yml": "Aperçu : # .github/release.yml | changelog:"
+        },
+        "Arch.sln": "Aperçu : ﻿ | Microsoft Visual Studio Solution File, Format Version 12.00",
+        ".editorconfig": "Aperçu : root = true | # All files",
+        "Directory.Build.targets": "Aperçu : <Project> | <Target Name=\"Unity\""
+    }
+}
